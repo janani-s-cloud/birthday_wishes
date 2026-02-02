@@ -1,0 +1,43 @@
+body {
+  margin: 0;
+  overflow: hidden;
+}
+
+.controls {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+}
+
+canvas {
+  position: absolute;
+}
+svg {
+  position: absolute;
+  display: none;
+}
+
+#continueBox{
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 10;
+}
+
+#continueBtn{
+  padding: 15px 35px;
+  font-size: 18px;
+  border: none;
+  border-radius: 30px;
+  background: #ee5282;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#continueBtn:hover{
+  transform: scale(1.1);
+  box-shadow: 0 10px 25px rgba(238,82,130,0.6);
+}
